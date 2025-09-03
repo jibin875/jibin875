@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hey, I'm Jibin 👋
 
-<!--
-**jibin875/jibin875** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### About me  
+- Working as an **Angular Developer at TCS**  
+- Started my career in **testing**, now  focusing on frontend  
+- Learning by building projects and trying out new ideas  
+- Interested in web development, clean code, and simple UI/UX  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tech I use  
+- Angular, TypeScript, JavaScript  
+- HTML, CSS  
+- Git & GitHub  
+- VS Code  
+
+---
+
+### On this profile  
+You’ll mostly find beginner and practice projects I built while learning. I keep improving them as I learn more, so it’s a mix of experiments and real projects.  
+
+---
+
+Thanks for stopping by 🙌
